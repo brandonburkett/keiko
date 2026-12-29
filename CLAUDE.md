@@ -40,7 +40,7 @@ Keiko, a training aid that semi-randomly displays MJER waza names. A **Vue 3** S
 ## Dependencies
 
 - Pinia 4 and vue-router 5 are ESM-only, and Pinia 4 needs `@vue/devtools-api` installed explicitly, it is a non-optional peer.
-- `overrides` pins `js-beautify` to v2 so `@vue/test-utils` stops pulling the old `minimatch` chain. Drop the override once test-utils depends on js-beautify 2 itself. Keep `npm audit` at zero.
+- `overrides` bumps `editorconfig` and `glob` under `js-beautify` so `@vue/test-utils` stops pulling the old `minimatch` chain. Drop the override once js-beautify ships patched versions itself. Keep `npm audit` at zero.
 - `npm run build` chains type-check and build with `&&`, no task runner dependency.
 
 ## Tests
