@@ -72,6 +72,6 @@ Deferred follow-ups. Not blocking, tackled as time allows.
 
 ## Drop the js-beautify override
 
-- `overrides` pins `js-beautify` to v2 so `@vue/test-utils` stops resolving the vulnerable
-  `editorconfig` and `glob` chain. Remove it once test-utils depends on js-beautify 2 directly.
+- `overrides` bumps `editorconfig` and `glob` under `js-beautify` because its 2.0.3 release still
+  resolves the vulnerable `minimatch` chain. Remove it once js-beautify ships patched versions.
 - Verify with `npm audit` (expect zero) and the `wrapper.html()` assertion in `BaseButton.test.ts`.
